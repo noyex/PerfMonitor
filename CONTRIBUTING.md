@@ -21,7 +21,7 @@ pull request. Nobody else merges into `main`.
    - **What** changes and **why**,
    - **How to test** it,
    - **Screenshots** or a short video for anything visible in the UI.
-6. CI must pass. The maintainer may ask for changes; push them to the same branch (no force-push after review starts).
+6. There is no CI, so say in the PR which tests you ran. The maintainer may ask for changes; push them to the same branch (no force-push after review starts).
    PRs are squash-merged.
 
 ## Conventions
